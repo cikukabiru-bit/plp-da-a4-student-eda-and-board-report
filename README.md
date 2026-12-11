@@ -57,4 +57,6 @@ Duka Electronics earned KES 71.8 million from 1,000 orders in the first half of 
 
 ## Live dashboard
 
-The Looker Studio dashboard (scorecards, monthly trend, branch and product breakdowns, date and channel filters) is described in [`dashboard.md`](dashboard.md), with its public link and screenshots.
+**Public Looker Studio dashboard:** https://lookerstudio.google.com/reporting/8158a508-1e21-4ecc-9d82-fe5a6cc265bf
+
+It has scorecards, a monthly trend, branch and product breakdowns, and date and channel filters. See [`dashboard.md`](dashboard.md) for screenshots and how it was built.
