@@ -1,0 +1,9 @@
+# Raw generated data: recreate with `python generate_data.py`
+student_performance.csv
+duka_sales.csv
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
